@@ -1,0 +1,18 @@
+[package]
+name = "ara1163"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1163 Pregnancy Support - local practical support, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1163"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1163"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
